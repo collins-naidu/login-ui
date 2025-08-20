@@ -1,0 +1,5 @@
+<div *ngIf="notification" class="notification-container">
+  <div [@notification] class="alert" [ngClass]="getAlertClass(notification)">
+    {{ notification.message }}
+  </div>
+</div>
